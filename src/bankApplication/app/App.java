@@ -75,7 +75,7 @@ public class App {
         System.out.print("enter a password:");
         String password = scanner.nextLine();
         try {
-            User user = authService.register(username, password);
+            authService.register(username, password);
             System.out.println("Register successfully " + username);
         } catch (Exception e) {
             System.out.println("❌ failed : " + e.getMessage());
@@ -219,7 +219,7 @@ public class App {
                 }
             } catch (Exception e) {
                 System.out.println("Error !" + e.getMessage());
-                ;
+
             }
         }
 
@@ -329,7 +329,7 @@ public class App {
 
     }
 
-    ;
+
 
 
 }
